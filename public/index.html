@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon Mini Game</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+        #game-container {
+            width: 90%;
+            max-width: 800px;
+            height: 600px;
+            border: 2px solid #333;
+            background-color: #fff;
+            position: relative;
+        }
+        #map {
+            width: 100%;
+            height: 100%;
+            background-color: #e0e0e0;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+        #controls {
+            margin-top: 20px;
+        }
+        button {
+            padding: 10px;
+            margin: 5px;
+            font-size: 16px;
+        }
+        #battle-area {
+            margin-top: 20px;
+            background-color: #d9d9d9;
+            padding: 15px;
+            border: 1px solid #333;
+        }
+        @media (max-width: 600px) {
+            #game-container {
+                height: 400px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Pokemon Mini Game</h1>
+    <div id="game-container">
+        <div id="map">
+            <!-- Game map will be drawn here -->
+        </div>
+    </div>
+    <div id="controls">
+        <button id="up">⬆️ Up</button>
+        <button id="down">⬇️ Down</button>
+        <button id="left">⬅️ Left</button>
+        <button id="right">➡️ Right</button>
+    </div>
+    <div id="battle-area">
+        <h2>Battle Interface</h2>
+        <div id="battle-log"></div>
+        <button id="attack">Attack</button>
+        <button id="run">Run</button>
+    </div>
+    <script>
+        // JavaScript for game mechanics will be added here.
+    </script>
+</body>
+</html>
